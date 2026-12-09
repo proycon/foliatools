@@ -4,9 +4,9 @@
 .. image:: http://applejack.science.ru.nl/lamabadge.php/foliatools
    :target: http://applejack.science.ru.nl/languagemachines/
 
-.. image:: https://www.repostatus.org/badges/latest/active.svg
-   :alt: Project Status: Active – The project has reached a stable, usable state and is being actively developed.
-   :target: https://www.repostatus.org/#active
+.. image:: https://www.repostatus.org/badges/latest/inactive.svg
+   :alt: Project Status: Inactive – The project has reached a stable, usable state but is no longer being actively developed; support/maintenance will be provided as time allows.
+   :target: https://www.repostatus.org/#inactive
 
 .. image:: https://img.shields.io/pypi/v/folia-tools
    :alt: Latest release in the Python Package Index
